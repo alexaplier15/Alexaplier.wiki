@@ -1,0 +1,3 @@
+**Welcome to the Alexaplier wiki!
+
+Today i walked to my academy in the rain realized i wasn't going to see my best friend today as she was leaving to go for a holiday but i was still with my other best friend he made me feel a bit happier today as i was feeling very miserable about her leaving and the rain and coldness made me feel tired and exhausted. Anyway i got to break like in 2 hrs and was hungry and then i said lets wait for Larissa but then Aaron reminded me that she has left for her short holiday and then i got upset again but we had a little laugh now im just sitting on my schools computer writing this out because i really cant be asked to do my exam work i will text back and let you guys know when im done with my school work.
